@@ -13,10 +13,19 @@ import fsx_for_windows_file_serverIcon from "../../../resources/aws/storage/fsx-
 import fsxIcon from "../../../resources/aws/storage/fsx.png";
 import multiple_volumes_resourceIcon from "../../../resources/aws/storage/multiple-volumes-resource.png";
 import s3_access_pointsIcon from "../../../resources/aws/storage/s3-access-points.png";
+import s3_express_one_zoneIcon from "../../../resources/aws/storage/s3-express-one-zone.png";
+import s3_filesIcon from "../../../resources/aws/storage/s3-files.png";
 import s3_glacier_archiveIcon from "../../../resources/aws/storage/s3-glacier-archive.png";
+import s3_glacier_deep_archiveIcon from "../../../resources/aws/storage/s3-glacier-deep-archive.png";
+import s3_glacier_flexible_retrievalIcon from "../../../resources/aws/storage/s3-glacier-flexible-retrieval.png";
+import s3_glacier_instant_retrievalIcon from "../../../resources/aws/storage/s3-glacier-instant-retrieval.png";
 import s3_glacier_vaultIcon from "../../../resources/aws/storage/s3-glacier-vault.png";
 import s3_glacierIcon from "../../../resources/aws/storage/s3-glacier.png";
+import s3_intelligent_tieringIcon from "../../../resources/aws/storage/s3-intelligent-tiering.png";
 import s3_object_lambda_access_pointsIcon from "../../../resources/aws/storage/s3-object-lambda-access-points.png";
+import s3_one_zone_iaIcon from "../../../resources/aws/storage/s3-one-zone-ia.png";
+import s3_standard_iaIcon from "../../../resources/aws/storage/s3-standard-ia.png";
+import s3_standardIcon from "../../../resources/aws/storage/s3-standard.png";
 import simple_storage_service_s3_bucket_with_objectsIcon from "../../../resources/aws/storage/simple-storage-service-s3-bucket-with-objects.png";
 import simple_storage_service_s3_bucketIcon from "../../../resources/aws/storage/simple-storage-service-s3-bucket.png";
 import simple_storage_service_s3_objectIcon from "../../../resources/aws/storage/simple-storage-service-s3-object.png";
@@ -138,10 +147,45 @@ export function S3AccessPoints(label?: string, options?: Record<string, unknown>
   return node;
 }
 
+export function S3ExpressOneZone(label?: string, options?: Record<string, unknown>) {
+  const node = _Storage(label ?? "S3ExpressOneZone", options);
+  (node as unknown as Record<string, unknown>)["~resource"] = "S3ExpressOneZone";
+  (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_express_one_zoneIcon;
+  return node;
+}
+
+export function S3Files(label?: string, options?: Record<string, unknown>) {
+  const node = _Storage(label ?? "S3Files", options);
+  (node as unknown as Record<string, unknown>)["~resource"] = "S3Files";
+  (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_filesIcon;
+  return node;
+}
+
 export function S3GlacierArchive(label?: string, options?: Record<string, unknown>) {
   const node = _Storage(label ?? "S3GlacierArchive", options);
   (node as unknown as Record<string, unknown>)["~resource"] = "S3GlacierArchive";
   (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_glacier_archiveIcon;
+  return node;
+}
+
+export function S3GlacierDeepArchive(label?: string, options?: Record<string, unknown>) {
+  const node = _Storage(label ?? "S3GlacierDeepArchive", options);
+  (node as unknown as Record<string, unknown>)["~resource"] = "S3GlacierDeepArchive";
+  (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_glacier_deep_archiveIcon;
+  return node;
+}
+
+export function S3GlacierFlexibleRetrieval(label?: string, options?: Record<string, unknown>) {
+  const node = _Storage(label ?? "S3GlacierFlexibleRetrieval", options);
+  (node as unknown as Record<string, unknown>)["~resource"] = "S3GlacierFlexibleRetrieval";
+  (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_glacier_flexible_retrievalIcon;
+  return node;
+}
+
+export function S3GlacierInstantRetrieval(label?: string, options?: Record<string, unknown>) {
+  const node = _Storage(label ?? "S3GlacierInstantRetrieval", options);
+  (node as unknown as Record<string, unknown>)["~resource"] = "S3GlacierInstantRetrieval";
+  (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_glacier_instant_retrievalIcon;
   return node;
 }
 
@@ -159,10 +203,38 @@ export function S3Glacier(label?: string, options?: Record<string, unknown>) {
   return node;
 }
 
+export function S3IntelligentTiering(label?: string, options?: Record<string, unknown>) {
+  const node = _Storage(label ?? "S3IntelligentTiering", options);
+  (node as unknown as Record<string, unknown>)["~resource"] = "S3IntelligentTiering";
+  (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_intelligent_tieringIcon;
+  return node;
+}
+
 export function S3ObjectLambdaAccessPoints(label?: string, options?: Record<string, unknown>) {
   const node = _Storage(label ?? "S3ObjectLambdaAccessPoints", options);
   (node as unknown as Record<string, unknown>)["~resource"] = "S3ObjectLambdaAccessPoints";
   (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_object_lambda_access_pointsIcon;
+  return node;
+}
+
+export function S3OneZoneIa(label?: string, options?: Record<string, unknown>) {
+  const node = _Storage(label ?? "S3OneZoneIa", options);
+  (node as unknown as Record<string, unknown>)["~resource"] = "S3OneZoneIa";
+  (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_one_zone_iaIcon;
+  return node;
+}
+
+export function S3StandardIa(label?: string, options?: Record<string, unknown>) {
+  const node = _Storage(label ?? "S3StandardIa", options);
+  (node as unknown as Record<string, unknown>)["~resource"] = "S3StandardIa";
+  (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_standard_iaIcon;
+  return node;
+}
+
+export function S3Standard(label?: string, options?: Record<string, unknown>) {
+  const node = _Storage(label ?? "S3Standard", options);
+  (node as unknown as Record<string, unknown>)["~resource"] = "S3Standard";
+  (node as unknown as Record<string, unknown>)["~iconDataUrl"] = s3_standardIcon;
   return node;
 }
 
